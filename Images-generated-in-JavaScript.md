@@ -5,6 +5,7 @@ Even if some things can't ultimately be done by mPDF, we should have some commun
 Examples of images to print:
 * http://demo.bpmn.io/s/pizza-collaboration
 * https://github.com/mbostock/d3/wiki/Gallery
+* https://google-developers.appspot.com/chart/interactive/docs/gallery
 
 Running JavaScript server-side in PHP
 * http://www.php-js.com/
