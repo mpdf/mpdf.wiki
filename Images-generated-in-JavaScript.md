@@ -6,6 +6,16 @@ Examples of images to print:
 * http://demo.bpmn.io/s/pizza-collaboration
 * https://github.com/mbostock/d3/wiki/Gallery
 
+
+Running JavaScript server-side
+* PHP
+** http://www.php-js.com/
+*** https://www.openhub.net/p/PHPJS
+** http://php.net/manual/en/v8js.examples.php
+*** https://www.openhub.net/p/v8js
+* NodeJS
+
+
 About MathJAX support:
 * http://www.mpdf1.com/forum/discussion/1046/how-does-mpdf-support-svg-and-mathjax/p1
 * http://mpdf1.com/manual/index.php?tid=495
