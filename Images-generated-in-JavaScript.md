@@ -1,4 +1,4 @@
-This is to brainstorm on how to handle images generated via JavaScript in mPDF. It is possible to generate server-side graphs from table data with JPGraph http://mpdf1.com/manual/index.php?tid=364   However, the is a trend to use JavaScript to generate fancy charts, with http://d3js.org/ offering a fantastic amount of possibilities.
+This is to brainstorm on how to handle images generated via JavaScript in mPDF. It is possible to generate server-side graphs from table data with JPGraph: http://mpdf1.com/manual/index.php?tid=364   However, the is a trend to use JavaScript to generate fancy charts, with http://d3js.org/ offering a fantastic amount of possibilities.
 
 Even if some things can't ultimately be done by mPDF, we should have some community solutions using other software. Having static images (ex.: png) is useful for inclusion in PDFs but also to send via email.
 
