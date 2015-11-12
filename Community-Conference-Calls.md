@@ -6,8 +6,8 @@ Next one (first official): December 2015
 We need to find an acceptable time. We have one contributor in Australia. Are there any on the West Coast?
 
 ## Where
-https://meet.jit.si/mPDF
-Participants can access with a browser that supports WebRTC. Please have a headset to avoid echo. You can use your webcam if you want to, but you don't have to. We'll record the conference. It is possible to share your screen by installing a Chrome or Firefox plugin
+* https://meet.jit.si/mPDF
+* Participants can access with a browser that supports WebRTC. Please have a headset to avoid echo. You can use your webcam if you want to, but you don't have to. We'll record the conference. It is possible to share your screen by installing a Chrome or Firefox plugin
 
 ## Topics
 ### Introduction of participants
