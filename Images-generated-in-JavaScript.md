@@ -6,6 +6,7 @@ Examples of images to print:
 * http://demo.bpmn.io/s/pizza-collaboration
 * https://github.com/mbostock/d3/wiki/Gallery
 * https://google-developers.appspot.com/chart/interactive/docs/gallery
+* https://plot.ly/javascript/#basic-charts
 
 Running JavaScript server-side in PHP
 * http://www.php-js.com/
