@@ -24,3 +24,4 @@ Related links about the topic
 * http://www.mpdf1.com/forum/discussion/428/graphs-from-google-chart-tool-in-pdf/p1
 * http://engineering.brandwatch.com/server-side-rendering-of-visualisations-using-nodejs/
 * http://inside-out.xyz/technology/how-to-take-a-snapshot-of-an-html5-container.html
+* https://plot.ly/javascript/static-image-export/
