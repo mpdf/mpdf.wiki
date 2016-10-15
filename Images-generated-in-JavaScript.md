@@ -2,7 +2,7 @@ This is to brainstorm on how to handle images generated via JavaScript in mPDF. 
 
 Even if some things can't ultimately be done by mPDF, we should have some community solutions using other software. Having static images (ex.: png) is useful for inclusion in PDFs but also to send via email.
 
-Examples of images to print:
+Examples of images to print
 * http://demo.bpmn.io/s/pizza-collaboration
 * https://github.com/mbostock/d3/wiki/Gallery
 * https://google-developers.appspot.com/chart/interactive/docs/gallery
@@ -15,10 +15,16 @@ Running JavaScript server-side in PHP
 * http://php.net/manual/en/v8js.examples.php
 * https://www.openhub.net/p/v8js
 
-About MathJAX support:
+About MathJAX support
 * http://www.mpdf1.com/forum/discussion/1046/how-does-mpdf-support-svg-and-mathjax/p1
 * http://mpdf1.com/manual/index.php?tid=495
 * https://github.com/mpdf/mpdf/issues/41
+
+About screen capture
+* http://phantomjs.org/screen-capture.html
+ * https://github.com/jakoch/phantomjs-installer
+ * http://jonnnnyw.github.io/php-phantomjs/
+
 
 Related links about the topic
 * http://www.mpdf1.com/forum/discussion/428/graphs-from-google-chart-tool-in-pdf/p1
